@@ -4,7 +4,7 @@ A local-first workspace for freelance digital marketing. It brings clients, task
 
 **[Try the public demo](https://fiju123.github.io/fijas-workspace/)** · [Installation](#run-locally) · [Contributing](CONTRIBUTING.md) · [MIT License](LICENSE)
 
-[Version 1.0 release](https://github.com/fiju123/fijas-workspace/releases/tag/v1.0.0) · [Changelog](CHANGELOG.md) · [Report a bug or suggest a feature](https://github.com/fiju123/fijas-workspace/issues/new)
+[Version 1.0 release](https://github.com/fiju123/fijas-workspace/releases/tag/v1.0.0) · [Demo video (MP4)](https://github.com/fiju123/fijas-workspace/releases/download/v1.0.0/Fijas-Workspace-v1.0-Demo.mp4) · [Changelog](CHANGELOG.md) · [Report a bug or suggest a feature](https://github.com/fiju123/fijas-workspace/issues/new)
 
 The demo opens with fictional sample records and works without registration. Changes stay in the visiting browser. Cloud storage and invoice uploads are available when you configure your own Supabase project.
 
