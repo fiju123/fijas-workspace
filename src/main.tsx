@@ -255,7 +255,7 @@ function App({repository=browserRepository,cloud}: {repository?:WorkspaceReposit
       </div>
     </aside>
     <div className="app-main"><header className="topbar"><div className="breadcrumb"><button className="icon-button mobile-menu" aria-label={mobile?'Close navigation':'Open navigation'} aria-expanded={mobile} onClick={()=>setMobile(!mobile)}>{mobile?<X size={22}/>:<Menu size={22}/>}</button><activePage.icon size={18}/><span>{activePage.title}</span></div><div className="header-actions">
-      {data?.sample && <button className="sample-chip" onClick={()=>navigate('settings')}><CircleHelp size={14}/>Sample data</button>}
+      {import.meta.env.MODE === 'demo' ? <span className="sample-chip" title="Fictional sample data, saved only in this browser"><CircleHelp size={14}/>Public demo</span> : data?.sample && <button className="sample-chip" onClick={()=>navigate('settings')}><CircleHelp size={14}/>Sample data</button>}
       {data && <><button className="icon-button theme-button" aria-label="Search workspace" title="Search workspace (Ctrl/Command + K)" onClick={()=>setUtility('search')}><Search size={18}/></button>
         <button className="icon-button theme-button reminder-button" aria-label={reminders.length ? 'Task reminders, '+reminders.length+' due' : 'Task reminders'} title="Task reminders" onClick={()=>setUtility('reminders')}><Bell size={18}/>{reminders.length>0&&<span className="reminder-dot"/>}</button></>}
       <button className="icon-button theme-button" aria-label={theme==='dark'?'Switch to light mode':'Switch to dark mode'} title={theme==='dark'?'Light mode':'Dark mode'} disabled={!data} onClick={()=>void save(prev=>({...prev,profile:{...prev.profile,theme:prev.profile.theme==='dark'?'light':'dark'}}),'Appearance updated.').then(()=>setSettingsKey(k=>k+1)).catch(report)}>{theme==='dark'?<Sun size={19}/>:<Moon size={19}/>}</button>
@@ -323,7 +323,7 @@ function Root() {
 
 createRoot(document.getElementById('root')!).render(<StrictMode><Root/></StrictMode>)
 
-if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+if (import.meta.env.PROD && import.meta.env.MODE !== 'demo' && 'serviceWorker' in navigator) {
   void navigator.serviceWorker.register('/sw.js').catch(error => {
     console.warn('Could not register the Fijas Workspace service worker.', error)
   })

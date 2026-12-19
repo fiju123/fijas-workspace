@@ -9,7 +9,7 @@ export interface WorkspaceRepository {
   save(workspace: Workspace): Promise<void>
 }
 
-const storageKey = 'fijas-workspace-v1'
+const storageKey = import.meta.env?.MODE === 'demo' ? 'fijas-workspace-public-demo-v1' : 'fijas-workspace-v1'
 export function readLegacyWorkspace() {
   return localStorage.getItem(storageKey)
 }

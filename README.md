@@ -2,6 +2,22 @@
 
 A local-first workspace for freelance digital marketing. It brings clients, tasks, content planning, advertising metrics, finances, and notes into a single React and TypeScript application.
 
+**[Try the public demo](https://fiju123.github.io/fijas-workspace/)** · [Installation](#run-locally) · [MIT License](LICENSE)
+
+The demo opens with fictional sample records and works without registration. Changes stay in the visiting browser. Cloud storage and invoice uploads are available when you configure your own Supabase project.
+
+## Explore the application
+
+| Area | What you can try |
+| --- | --- |
+| Dashboard and Tasks | Daily priorities, task filters, Kanban, deadlines, recurring tasks and reminders |
+| Clients and Content | Client profiles, content approvals and calendar planning |
+| Ads Management | Campaign budgets, spend, leads, click metrics and return on ad spend |
+| Finance and Services | Transactions, client ledgers, partial payments, service categories and statements |
+| Vendors | Multi-profession vendor profiles, line-item invoices, payables, work assignments and internal reports |
+
+The application supports INR, AED and USD, light and dark themes, responsive layouts and PDF, Excel and CSV statements.
+
 ## Run locally
 
 Use Node.js 22.12 or later and npm.
@@ -20,6 +36,8 @@ npm run preview
 ```
 
 The build runs TypeScript checks and generates a static bundle in `dist/`. The test command covers scheduling, legacy backups, sample cleanup, payment dates, and CSV exports. The preview command serves the production bundle locally. The project uses the WebAssembly build of Rollup on systems that block native add-ons.
+
+To build the isolated GitHub Pages demo, use `npm run build:demo`. The demo build requires empty Supabase environment settings and produces `dist-demo/`. It uses a separate browser storage key for sample data.
 
 ## Use the workspace
 

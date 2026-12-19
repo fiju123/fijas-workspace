@@ -5,6 +5,7 @@ import type { Workspace } from './model'
 import { isBrowserKey } from './browserKey'
 
 function configuration() {
+  if (import.meta.env.MODE === 'demo') return {client:null,error:''}
   const url = import.meta.env.VITE_SUPABASE_URL?.trim()
   const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY?.trim()
   if (!url && !key) return {client:null,error:''}
