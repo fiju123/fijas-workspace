@@ -18,6 +18,26 @@ The demo opens with fictional sample records and works without registration. Cha
 
 The application supports INR, AED and USD, light and dark themes, responsive layouts and PDF, Excel and CSV statements.
 
+## Screenshots
+
+These screenshots show the public demo with fictional client and vendor records.
+
+### Dashboard
+
+![Dashboard with productivity chart, task totals and financial snapshot](docs/screenshots/dashboard.jpg)
+
+### Task management
+
+![Task list with priorities, deadlines and status filters](docs/screenshots/tasks.jpg)
+
+### Finance overview
+
+![Finance dashboard with billing, expenses and client statement controls](docs/screenshots/finance.jpg)
+
+### Vendor management
+
+![Vendor profile and example vendor invoice](docs/screenshots/vendors.jpg)
+
 ## Run locally
 
 Use Node.js 22.12 or later and npm.
